@@ -1,1 +1,0 @@
-part of 'workspace_bloc.dart';abstract class WorkspaceEvent extends Equatable {  const WorkspaceEvent();}class GetWorkspacesEvent extends WorkspaceEvent {  GetWorkspacesEvent();  @override  List<Object> get props => [];}

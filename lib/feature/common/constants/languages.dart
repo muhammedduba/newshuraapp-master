@@ -1,1 +1,0 @@
-import 'package:shura_app_v1/feature/domain/entities/language_entity.dart';class Languages {  Languages._();  static List<LanguageEntity> languages = [    LanguageEntity(code: 'en', value: 'English'),    LanguageEntity(code: 'ja', value: 'japan'),    //LanguageEntity(code: 'ar', value: 'arabic'),  ];}

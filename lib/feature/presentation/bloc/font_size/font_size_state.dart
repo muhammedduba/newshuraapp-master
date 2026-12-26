@@ -1,1 +1,0 @@
-part of 'font_size_bloc.dart';@immutableabstract class FontSizeState {}class FontSizeInitial extends FontSizeState {}class TextSizeChanged extends FontSizeState {  final double textSize;  TextSizeChanged({required this.textSize});}

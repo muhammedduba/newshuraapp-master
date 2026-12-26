@@ -1,1 +1,0 @@
-part of 'back_dropped_bloc.dart';@immutableabstract class BackDroppedState {}class BackDroppedInitial extends BackDroppedState {}class BackPressedState extends BackDroppedState {  final bool isHome;  BackPressedState({required this.isHome});}

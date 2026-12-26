@@ -1,1 +1,0 @@
-import 'package:shura_app_v1/feature/domain/entities/file/folder.dart';import 'package:shura_app_v1/feature/domain/entities/file/folder_path.dart';import 'package:shura_app_v1/feature/domain/entities/file/page.dart';class Tree {  List<Folder>? folders;  List<FolderPath>? folderPath;  List<Pages>? pages;  Tree({this.folders, this.folderPath, this.pages});}

@@ -1,1 +1,0 @@
-part of 'quick_access_search_bloc.dart';@immutableabstract class QuickAccessSearchEvent {}class SearchBoxClicked extends QuickAccessSearchEvent {  final String text;  final bool isSearchFocus;  SearchBoxClicked({required this.text, required this.isSearchFocus});}

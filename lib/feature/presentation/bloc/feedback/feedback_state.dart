@@ -1,1 +1,0 @@
-part of 'feedback_bloc.dart';@immutableabstract class FeedbackState {}class FeedbackInitial extends FeedbackState {}class FeedbackSendSuccessfully extends FeedbackState {}class FeedbackSendFailure extends FeedbackState {  final String? errorMessage;  FeedbackSendFailure({this.errorMessage});}class FeedbackSendLoading extends FeedbackState {}

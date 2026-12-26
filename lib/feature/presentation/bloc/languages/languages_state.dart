@@ -1,1 +1,0 @@
-part of 'languages_bloc.dart';@immutableabstract class LanguagesState {}class LanguagesLoaded extends LanguagesState {  final Locale locale;  LanguagesLoaded({required this.locale});}

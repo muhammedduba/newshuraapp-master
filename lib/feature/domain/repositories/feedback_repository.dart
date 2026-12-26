@@ -1,1 +1,0 @@
-import 'package:dartz/dartz.dart';import 'package:shura_app_v1/core/failure/failures.dart';abstract class FeedbackRepository {  Future<Either<AuthenticationFailure, bool>> sendFeedback(      String? email, String? name, String message);}
