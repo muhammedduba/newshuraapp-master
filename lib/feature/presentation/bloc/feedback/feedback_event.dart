@@ -1,0 +1,1 @@
+part of 'feedback_bloc.dart';@immutableabstract class FeedbackEvent {}class FeedbackButtonPressed extends FeedbackEvent {  final String? token;  final String? email;  final String? name;  final String message;  FeedbackButtonPressed(this.token, this.email, this.name, this.message);}

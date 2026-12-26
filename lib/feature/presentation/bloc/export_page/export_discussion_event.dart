@@ -1,0 +1,1 @@
+part of 'export_discussion_bloc.dart';abstract class ExportDiscussionEvent {}class SelectExportPageEvent extends ExportDiscussionEvent {  final String? selectPageId;  final bool isPageSelected;  SelectExportPageEvent(      {required this.selectPageId, required this.isPageSelected});  @override  List<Object> get props => [];}

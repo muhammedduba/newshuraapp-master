@@ -1,0 +1,1 @@
+part of 'back_dropped_bloc.dart';@immutableabstract class BackDroppedEvent {}class PressBackEvent extends BackDroppedEvent {  final bool isHome;  PressBackEvent({required this.isHome});}

@@ -1,0 +1,1 @@
+class FolderPath {  String? name;  String? sId;  FolderPath({this.name, this.sId});  FolderPath.fromJson(Map<String, dynamic> json) {    name = json['name'];    sId = json['_id'];  }  Map<String, dynamic> toJson() {    final Map<String, dynamic> data = new Map<String, dynamic>();    data['name'] = this.name;    data['_id'] = this.sId;    return data;  }}

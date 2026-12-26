@@ -1,0 +1,1 @@
+part of 'quick_access_search_bloc.dart';@immutableabstract class QuickAccessSearchState {}class QuickAccessSearchInitial extends QuickAccessSearchState {}class QuickAccessSearchDone extends QuickAccessSearchState {  final String text;  final bool isSearchFocus;  QuickAccessSearchDone({required this.text, required this.isSearchFocus});}

@@ -1,0 +1,1 @@
+import 'package:shura_app_v1/feature/domain/entities/workspace/workspace.dart';class WorkspaceAndContact {  List<Workspace>? workspaces;  String? selectedWs;  String? selectedWsName;  int? isAdminOnSelect;  WorkspaceAndContact(      {this.workspaces,      this.selectedWs,      this.selectedWsName,      this.isAdminOnSelect});}

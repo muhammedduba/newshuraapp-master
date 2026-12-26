@@ -1,0 +1,1 @@
+part of 'font_size_bloc.dart';@immutableabstract class FontSizeEvent {}class ChangeFontSizeEvent extends FontSizeEvent {  final double textSize;  ChangeFontSizeEvent({required this.textSize});}

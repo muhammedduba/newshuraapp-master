@@ -1,0 +1,1 @@
+import 'package:flutter/cupertino.dart';void scrollListDown(ScrollController? controller, int duration) async {  await Future.delayed(Duration(milliseconds: duration))      .then((value) => controller!.animateTo(            controller.position.maxScrollExtent,            curve: Curves.easeOut,            duration: const Duration(milliseconds: 300),          ));}

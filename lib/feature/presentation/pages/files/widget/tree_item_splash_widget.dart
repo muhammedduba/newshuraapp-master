@@ -1,0 +1,1 @@
+import 'package:flutter/material.dart';import 'package:shura_app_v1/feature/presentation/theme/app_theme.dart';class TreeItemSlashWidget extends StatelessWidget {  @override  Widget build(BuildContext context) {    return Container(      child: Text(        '/',        style: TextStyle(fontSize: 18, color: AppTheme.smaGreen),      ),    );  }}

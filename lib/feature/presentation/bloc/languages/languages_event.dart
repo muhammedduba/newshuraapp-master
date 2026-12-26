@@ -1,0 +1,1 @@
+part of 'languages_bloc.dart';@immutableabstract class LanguagesEvent {}class ToggleLanguageEvent extends LanguagesEvent {  final Locale locale;  ToggleLanguageEvent({required this.locale});}
